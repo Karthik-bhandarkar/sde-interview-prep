@@ -39,8 +39,7 @@ print("total: ",total)
 
 # Count 85
 count_85 = marks.count(85)
-print("The index of 90 is:", index_90)
-
+print(f'85 appears "{count_85}" times')
 # Find index of 90
 index_90 = marks.index(90)
-print("The index of 90 is : "index_90)
+print("The index of 90 is : ",index_90)
