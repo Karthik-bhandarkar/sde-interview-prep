@@ -15,6 +15,7 @@ This repository documents my Python learning journey **in exact chronological or
 | 07 | While Loop | [`07-While-Loop`](./07-While-Loop) | Completed ✅ | 18 / 18 |
 | 08 | For Loop | [`08-For-Loop`](./08-For-Loop) | Completed ✅ | 9 / 9 |
 | 09 | String Algorithms | [`09-String`](./09-String) | Completed ✅ | 6 / 6 |
+| 10 | Lists | [`10-List`](./10-List) | Completed ✅ | 8 / 8 |
 
 ---
 
